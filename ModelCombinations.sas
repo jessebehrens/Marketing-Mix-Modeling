@@ -35,7 +35,7 @@ DATA finalvars;
   length var_group $50.;
   
   /*These are variables that will not be used as part of the fixed variables.  They
-    are not modeling inputs.
+    are not modeling inputs.*/
     
   where lowcase(name) not in ('date','epsilon','geo','geo_rand','region','y');
   
